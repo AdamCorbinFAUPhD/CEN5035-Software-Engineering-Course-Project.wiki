@@ -2,8 +2,8 @@ Welcome to the CEN5035-Software-Engineering-Course-Project wiki!
 
 Since this is supposed to be some kind of IOT project I think in a minimum we probably want to have a web server to be able to display info about the device and control any device that we want.
 
-#T.j bot
+# Tj bot
 From what I understand you can move the robot around around it probably has a camera a light and maybe a speaker? Looks like there are some sets of code we can use here https://github.com/ibmtjbot/tjbot/blob/master/recipes/README.md . Maybe we can say it to companion bought that will respond to different colors maybe different color cards. Like color postit notes. So we could probably use some kind of color detection from the camera which I'm sure they're a lot of resources out there to be able to do that shouldn't be too bad. maybe we can have some kind of response based off the LED or the speaker. Along those lines, if it's a companion maybe we can add a temperature sensor to it and some kind of response maybe with the LED or the movement of the bot to display whether it's cold or hot. From a testing perspective we probably could use hair dryer for hot maybe putting in the freezer for cold or cooler that's cold.
 
-#Kit project
+# Kit project
 For the project I was thinking maybe a smart alarm system using the motion sensor detect movement. When the sensor has been tripped maybe sending out text messages to alert the homeowner.  maybe there can be a reply back saying to ignore the detection.I don't think the kits have any cameras but maybe we can then have like a screenshot If we had a camera to show what the motion picked up. Maybe have some kind of buzzer if something gets triggered too. Maybe we have a keypad to disarm the alarms. This idea is pretty overkill but possibly the alarm system can be smart like a nest thermostat by looking at your calendar in as long as people feel on their calendar appropriately either shared color under multiple calendars you can kind of guess when the alarm system should be activated.
