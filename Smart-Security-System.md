@@ -4,6 +4,7 @@ For the project I was thinking maybe a smart alarm system using the motion senso
 * Motion sensor to detect intruders
 * Buzzer to scare off intruders
 * Camera to capture when motion gets triggered. Store up on the cloud, send text to homeowner with link to image
+  * Here is link to connect up the Playstation eye: https://www.raspberrypi.org/forums/viewtopic.php?t=7397
 * Speaker to announce breakin, or movement detected
 * Flashing LED to scare off intruders?
 * Keypad to arm or disarm the alarm
